@@ -79,7 +79,7 @@ RHEL 9 virtual machines on VMware for practicing LVM, SELinux, firewalld, cron j
 ## 📫 Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/mahesh-bhurake"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="http://www.linkedin.com/in/mahesh-bhurake-5574a9228"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:bhurakemahesh7219@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
